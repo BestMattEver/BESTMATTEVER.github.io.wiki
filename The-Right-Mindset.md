@@ -1,0 +1,2 @@
+
+The Right Mindset
